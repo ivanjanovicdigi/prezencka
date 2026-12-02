@@ -16,5 +16,6 @@ class Program
         Console.WriteLine("Linda tu bola.");
         
         Console.WriteLine("Toto Je Kubova Brancha");
+        Console.WriteLine("toto je zmena na pull request nosko");
     }
 }
