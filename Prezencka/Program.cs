@@ -32,5 +32,23 @@ class Program
         Console.WriteLine("toto je zmena paulinkinej branch");
 
         Console.WriteLine("toto je zmena merge request");
+        
+        
+        Console.WriteLine("V komentari nizsie je Svetova retrospektiva.");
+        
+        //-Čo sú hlavné koncepty z dnešnej hodiny?
+        // 1. git merge request
+        // 2. merge conflict
+        // 3. pull request
+        // 4. branches
+        
+        // - Ako rozumiem konceptom z hodiny?
+        // 1. branche su proste vetvy z hlavneho stromu (main), cez ktore vieme menit a editovat main kod a nasledne ho mergenut s povodnym branchom
+        // 2. merge conflict je ked je nejaka nezhoda v tvojom commite a musis ho bud manualne alebo ti ho git automaticky upravi
+        
+        
+        // - Hodnotenie hodiny
+        // 1. vpohode, troska chaos kvoli tomu, ze vsetci mergeovali do main branchu a stale sa to menilo
+        // 2. spoluziaci mi to vysvetlili a boli ochotni
     }
 }
