@@ -21,6 +21,6 @@ class Program
         
         //---------------------------------------------------
 
-        Console.WriteLine("Toto je kod na merge request");
+        Console.WriteLine("Toto je kod na merge request v2");
     }
 }
