@@ -22,6 +22,8 @@ class Program
         
         
         
-        Console.WriteLine("ZMENA ktora sa týka MERGE REQUEST");
+        Console.WriteLine("ZMENA ktora sa týka MERGE REQUEST  version 2");
+        
+        
     }
 }
