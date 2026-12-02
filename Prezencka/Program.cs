@@ -16,6 +16,6 @@ class Program
         Console.WriteLine("Linda tu bola.");
         
         Console.WriteLine("Toto je moja zmena v mojej brachi - Tomas Trnka");
-        Console.WriteLine("Zmena ktora sa tyka merge requestu");
+        Console.WriteLine("Zmena ktora sa tyka merge requestu verzia 2");
     }
 }
