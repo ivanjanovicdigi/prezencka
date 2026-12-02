@@ -22,6 +22,6 @@ class Program
         //---------------------------------------------------
 
         Console.WriteLine("Toto je kod na merge request v2");
-        Console.WriteLine("Preco ste vsetci taki agresivni? - Sveto");
+        Console.WriteLine("Preco ste vsetci taki agresivni? - Svetko");
     }
 }
