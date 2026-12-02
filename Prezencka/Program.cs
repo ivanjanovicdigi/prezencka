@@ -17,6 +17,5 @@ class Program
         Console.WriteLine("toto je zmena paulinkinej branch");
 
         Console.WriteLine("toto je zmena merge request");
-
     }
 }
