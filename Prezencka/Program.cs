@@ -18,5 +18,9 @@ class Program
         Console.WriteLine("Linda tu bola.");
 
         Console.WriteLine("Toto je moja zmena v mojej Branchi - ivan");
+        
+        //---------------------------------------------------
+
+        Console.WriteLine("Toto je kod na merge request");
     }
 }
