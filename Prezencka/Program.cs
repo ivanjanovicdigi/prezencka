@@ -16,6 +16,7 @@ class Program
         Console.WriteLine("Bol som tu a volam sa Paula");
         Console.WriteLine("Bol som tu a volam sa David.");
         Console.WriteLine("Bol som tu a volam sa David K.");
-        Console.WriteLine("Linda tu bola.");
+        Console.WriteLine("Linda tu bola."); 
+        Console.WriteLine("Merge request");
     } 
 }
