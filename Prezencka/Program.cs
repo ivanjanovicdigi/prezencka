@@ -16,6 +16,6 @@ class Program
         Console.WriteLine("Linda tu bola.");
         
         Console.WriteLine("Toto je zmena v mojej branch - David K");
-        Console.WriteLine("Toto je kod na Merge request 2");
+        Console.WriteLine("Toto je kod na Merge request 3");
     }
 }
