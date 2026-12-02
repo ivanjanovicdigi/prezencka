@@ -15,8 +15,8 @@ class Program
         Console.WriteLine("Bol som tu a volam sa David K.");
         Console.WriteLine("Linda tu bola.");
         Console.WriteLine("toto je zmena paulinkinej branch");
-        
+
         Console.WriteLine("toto je zmena merge request");
-        
+
     }
 }
