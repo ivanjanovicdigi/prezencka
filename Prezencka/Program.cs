@@ -18,5 +18,10 @@ class Program
         
         
         Console.WriteLine("Tuto som spravil zmenu Simon");
+        
+        
+        
+        
+        Console.WriteLine("ZMENA ktora sa týka MERGE REQUEST");
     }
 }
