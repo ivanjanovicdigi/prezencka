@@ -8,7 +8,7 @@ class Program
         Console.WriteLine("Bol som tu a volam sa Tomas Trnka");
         Console.WriteLine("Simon Titus Glasa");
         Console.WriteLine("Bol som tu a volam sa Matej!");
-        Console.WriteLine("bol som tu = juraj pokojny");  
+        Console.WriteLine("bol som tu = juraj pokojny");
         Console.WriteLine("Bol som tu a volam sa Jakub Noskovič");
         Console.WriteLine("Bol som tu a volam sa Paula");
         Console.WriteLine("Bol som tu a volam sa David.");
@@ -16,5 +16,6 @@ class Program
         Console.WriteLine("Linda tu bola.");
         
         Console.WriteLine("Toto je moja zmena v mojej brenči - Matej");
+        Console.WriteLine("2011 JP Inc Keis Keis Keis");
     }
 }
