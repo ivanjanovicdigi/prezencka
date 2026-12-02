@@ -25,5 +25,8 @@ class Program
         //---------------------------------------------------
 
         Console.WriteLine("Toto je kod na merge request v2");
+        Console.WriteLine("toto je zmena paulinkinej branch");
+
+        Console.WriteLine("toto je zmena merge request");
     }
 }
